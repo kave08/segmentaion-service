@@ -1,0 +1,22 @@
+# Estimation Service Configuration Example
+# Copy this file to config.yaml and customize as needed
+
+server:
+  # HTTP server host
+  # 0.0.0.0 - listen on all interfaces
+  # localhost - listen only on localhost
+  host: "0.0.0.0"
+
+  # HTTP server port
+  port: "8080"
+
+cleanup:
+  # Cleanup interval for removing expired user-segment pairs
+  # Accepts: Xh (hours), Xm (minutes), Xs (seconds)
+  # Examples: 1h, 30m, 90s, 2h30m
+  interval: 1h
+
+# Environment Variable Override Examples:
+# - PORT=9000 ./server                    # Override port
+# - HOST=localhost ./server               # Override host
+# - CLEANUP_INTERVAL=30m ./server         # Override cleanup interval
